@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa Mía | Vince Leo G. Bandong</title>
+  <link rel="icon" href="./public/vince.webp">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=DM+Sans:wght@400;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body class="bg-ink font-sans text-base leading-relaxed text-paper antialiased">
+  <a class="sr-only z-30 bg-blood px-4 py-2 focus:not-sr-only focus:fixed focus:left-2 focus:top-2" href="#main">Skip to content</a>
+
+  <header class="fixed inset-x-0 top-0 z-20 border-b border-line bg-ink">
+    <nav class="w-full flex h-16  items-center justify-between px-6" aria-label="Main">
+      <a class="flex min-h-11 items-center gap-3 font-bold" href="index.html#home"><img src="./public/vince.webp" alt="" class="size-10 rounded-full bg-blood object-cover object-top">Vince Bandong</a>
+      <button id="toggle" class="min-h-11 rounded-lg border border-blood px-4 md:hidden" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <ul id="menu" class="absolute inset-x-0 top-16 hidden flex-col border-b border-line bg-ink px-6 py-2 md:static md:flex md:flex-row md:gap-8 md:border-0 md:p-0">
+        <li><a class="flex min-h-12 items-center border-b-2 border-transparent hover:text-flare aria-[current]:border-flare aria-[current]:text-flare" href="index.html#about">About</a></li>
+        <li><a class="flex min-h-12 items-center border-b-2 border-transparent hover:text-flare aria-[current]:border-flare aria-[current]:text-flare" href="index.html#projects" aria-current="page">Projects</a></li>
+        <li><a class="flex min-h-12 items-center border-b-2 border-transparent hover:text-flare aria-[current]:border-flare aria-[current]:text-flare" href="index.html#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" class="pt-16">
+    <section class="grid items-center gap-8 px-6 py-12 md:grid-cols-[1fr_2fr]">
+      <img src="./public/casamia.jpg" alt="Casa Mía logo" width="640" height="640" class="mx-auto h-auto w-full max-w-sm rounded-lg">
+      <div>
+        <a class="inline-flex min-h-11 items-center text-flare hover:underline" href="index.html#projects">← Back to projects</a>
+        <h1 class="font-display text-7xl font-black">Casa Mía</h1>
+        <p class="mt-4 text-xl lg:text-2xl">A boarding house management system that keeps rooms, rent, utility bills, repair requests and gate logs in one place for owners and tenants, with AI help on both sides.</p>
+      </div>
+    </section>
+    <section class="border-t border-line px-6 py-12">
+      <h2 class="mb-4 font-display text-5xl font-black">Details</h2>
+      <ul class="grid gap-4 md:grid-cols-3">
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Owner dashboard</h3><p>Manage rooms and reservations, send bills, review payments, follow up on repairs and view income analytics.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Tenant access</h3><p>Tenants sign up, request a room, check bills, report problems and read announcements.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Billing</h3><p>Rent, water and electricity are computed per room from rates and meter readings.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Payments</h3><p>Tenants pay through GCash, Maya or bank transfer, then upload proof for the owner to approve.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Gate time in and out</h3><p>Tenants scan a QR code at the gate that expires after 30 seconds.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Announcements</h3><p>The owner can post to everyone or send a private notice to chosen tenants.</p></li>
+      </ul>
+    </section>
+    <section class="border-t border-line px-6 py-12">
+      <h2 class="mb-4 font-display text-5xl font-black">Chatbot for tenants</h2>
+      <p class="mb-4 max-w-prose text-lg">Leyleyy is an AI helper inside the tenant portal, powered by Google Gemini.</p>
+      <ul class="grid gap-4 md:grid-cols-3">
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Answers account questions</h3><p>Covers the tenant’s own room, bills, payments, repair requests and announcements.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">English or Tagalog</h3><p>Replies in the language the tenant writes in.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Guides, never acts</h3><p>Explains house rules and app steps. It cannot pay, reserve or file requests for the tenant.</p></li>
+      </ul>
+    </section>
+    <section class="border-t border-line px-6 py-12">
+      <h2 class="mb-4 font-display text-5xl font-black">AI tools for the owner</h2>
+      <ul class="grid gap-4 md:grid-cols-3">
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Repair sorting</h3><p>Gives each request a category, a priority and a one-sentence summary.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Bill messages</h3><p>Drafts a friendly bill notice in English or Tagalog, which the owner can edit before sending.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Announcements</h3><p>Turns a short topic into a title and message in English or Tagalog.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Private notices</h3><p>Reads a short command, such as a reminder for overdue tenants, and prepares the notice.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Bill summary</h3><p>Says in plain words who still owes and whether anything is overdue.</p></li>
+      </ul>
+    </section>
+    <section class="border-t border-line px-6 py-12">
+      <h2 class="mb-4 font-display text-5xl font-black">How it helps users</h2>
+      <ul class="grid gap-4 md:grid-cols-3">
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">For owners</h3><p>Less manual listing, and a clear view of every room.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">For tenants</h3><p>Bills can be checked anytime, without asking the owner.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">For both</h3><p>One shared record reduces confusion about what is due.</p></li>
+      </ul>
+    </section>
+    <section class="border-t border-line px-6 py-12">
+      <h2 class="mb-4 font-display text-5xl font-black">The problem it solves</h2>
+      <p class="max-w-prose text-lg">Notebooks, paper receipts and chat messages are easy to lose and hard to total. This leads to wrong bills, missed payments and forgotten repairs. Casa Mía keeps these records together so they are easy to find and check.</p>
+    </section>
+  </main>
+
+  <footer class="border-t border-line px-6 py-8 text-center text-sm text-ash">© <span id="year">2026</span> Vince Leo G. Bandong</footer>
+</body>
+</html>

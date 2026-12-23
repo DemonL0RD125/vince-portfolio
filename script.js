@@ -20,6 +20,7 @@ document.addEventListener('keydown', (e) => {
 });
 
 function highlight() {
+  if (!document.querySelector('#home')) return;
   const atBottom = innerHeight + scrollY >= document.body.scrollHeight - 2;
   let current = '';
   document.querySelectorAll('main > section').forEach((section) => {
