@@ -15,9 +15,9 @@
   <header class="fixed inset-x-0 top-0 z-20 border-b border-line bg-ink">
     <nav class="w-full flex h-16  items-center justify-between px-6" aria-label="Main">
       <a class="flex min-h-11 items-center gap-3 font-bold" href="index.html#home"><img src="./public/vince.webp" alt="" class="size-10 rounded-full bg-blood object-cover object-top">Vince Bandong</a>
-      <button id="toggle" class="min-h-11 rounded-lg border border-blood px-4 md:hidden" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <button id="toggle" class="grid size-11 place-items-center rounded-lg border border-blood md:hidden" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
       <ul id="menu" class="absolute inset-x-0 top-16 hidden flex-col border-b border-line bg-ink px-6 py-2 md:static md:flex md:flex-row md:gap-8 md:border-0 md:p-0">
-        <li><a class="flex min-h-12 items-center border-b-2 border-transparent hover:text-flare aria-[current]:border-flare aria-[current]:text-flare" href="index.html#about">About</a></li>
+        <li><a class="flex min-h-12 items-center border-b-2 border-transparent hover:text-flare aria-[current]:border-flare aria-[current]:text-flare" href="index.html#about">About Me</a></li>
         <li><a class="flex min-h-12 items-center border-b-2 border-transparent hover:text-flare aria-[current]:border-flare aria-[current]:text-flare" href="index.html#projects" aria-current="page">Projects</a></li>
         <li><a class="flex min-h-12 items-center border-b-2 border-transparent hover:text-flare aria-[current]:border-flare aria-[current]:text-flare" href="index.html#contact">Contact</a></li>
       </ul>
@@ -30,46 +30,74 @@
       <div>
         <a class="inline-flex min-h-11 items-center text-flare hover:underline" href="index.html#projects">← Back to projects</a>
         <h1 class="font-display text-7xl font-black">Cucina Povera</h1>
-        <p class="mt-4 text-xl lg:text-2xl">A budget meal planner web app for the Philippines. It turns your budget, household size, meals per day, plan length and allergies into a meal plan with costs, a nutrition summary and a shopping list.</p>
+        <p class="mt-4 text-xl lg:text-2xl">A budget meal planner for the Philippines. It turns your budget, household and allergies into meals, with cost and nutrition shown in pesos and grams.</p>
+        <a class="mt-4 inline-flex min-h-11 items-center rounded-lg bg-blood px-6 font-bold" href="https://demonl0rd125.github.io/cucina-povera/index.html" target="_blank" rel="noopener">Open live demo</a>
       </div>
+    </section>
+    <section class="border-t border-line px-6 py-12">
+      <h2 class="mb-4 font-display text-5xl font-black">Screenshots</h2>
+      <ul class="flex snap-x gap-4 overflow-x-auto pb-4" tabindex="0" aria-label="Cucina Povera screenshots, scroll sideways">
+        <li class="shrink-0 snap-start">
+          <img src="./public/cucina-povera/login.webp" alt="Cucina Povera: Login page" width="1918" height="902" class="h-52 w-auto max-w-none rounded-lg border border-line sm:h-96">
+          <p class="mt-2 text-ash">Login page</p>
+        </li>
+        <li class="shrink-0 snap-start">
+          <img src="./public/cucina-povera/plan-form.webp" alt="Cucina Povera: Meal plan form" width="1895" height="902" class="h-52 w-auto max-w-none rounded-lg border border-line sm:h-96">
+          <p class="mt-2 text-ash">Meal plan form</p>
+        </li>
+        <li class="shrink-0 snap-start">
+          <img src="./public/cucina-povera/plan-result.webp" alt="Cucina Povera: Your meal plan" width="1896" height="905" class="h-52 w-auto max-w-none rounded-lg border border-line sm:h-96">
+          <p class="mt-2 text-ash">Your meal plan</p>
+        </li>
+        <li class="shrink-0 snap-start">
+          <img src="./public/cucina-povera/markets.webp" alt="Cucina Povera: Markets" width="1918" height="902" class="h-52 w-auto max-w-none rounded-lg border border-line sm:h-96">
+          <p class="mt-2 text-ash">Markets</p>
+        </li>
+        <li class="shrink-0 snap-start">
+          <img src="./public/cucina-povera/report.webp" alt="Cucina Povera: Price report" width="1918" height="905" class="h-52 w-auto max-w-none rounded-lg border border-line sm:h-96">
+          <p class="mt-2 text-ash">Price report</p>
+        </li>
+        <li class="shrink-0 snap-start">
+          <img src="./public/cucina-povera/saved.webp" alt="Cucina Povera: Saved plans" width="1918" height="903" class="h-52 w-auto max-w-none rounded-lg border border-line sm:h-96">
+          <p class="mt-2 text-ash">Saved plans</p>
+        </li>
+      </ul>
     </section>
     <section class="border-t border-line px-6 py-12">
       <h2 class="mb-4 font-display text-5xl font-black">Details</h2>
       <ul class="grid gap-4 md:grid-cols-3">
-        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Meal plan</h3><p>Shows meals, costs, a nutrition summary and a shopping list, and can be saved for later.</p></li>
-        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Budget check</h3><p>A budget bar shows how far a plan goes over, and a button swaps in cheaper meals.</p></li>
-        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Market prices</h3><p>Browse and search prices per market, and report a price you saw.</p></li>
-        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Price polls</h3><p>Users vote on whether a price went up, went down or is correct. Each account votes once.</p></li>
-        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Admin app</h3><p>Admins manage foods and market prices, approve reports and review polls with 5 or more votes.</p></li>
-        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Security</h3><p>Sign-in is verified on the server, with admin-only routes, rate limiting and image upload checks.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Meal plans</h3><p>Enter a budget, number of people, meals per day, duration and allergies to get a plan.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Cost and nutrition</h3><p>The plan shows the estimated cost, money left over, calories, protein and a shopping list.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Market prices</h3><p>Browse item prices for each market.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Price reports</h3><p>Shoppers send prices they see. An admin checks them before they go live.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Price polls</h3><p>One vote per account. An admin reviews closed polls with 5 or more votes.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Admin app</h3><p>Manage the food catalog, market prices, price reports and poll reviews.</p></li>
       </ul>
     </section>
     <section class="border-t border-line px-6 py-12">
       <h2 class="mb-4 font-display text-5xl font-black">AI features</h2>
       <ul class="grid gap-4 md:grid-cols-3">
-        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Meal planning</h3><p>Gemini picks only catalog foods that are safe for your allergies. If the request fails, you still get a low-cost plan.</p></li>
-        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Food autofill for admins</h3><p>Fills in blank food details such as nutrition, allergens and steps for the admin to review.</p></li>
-        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Weekly price summary</h3><p>Gives admins an AI-written summary of prices for the week.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Meal planning</h3><p>Gemini picks only catalog foods that are safe for the listed allergies.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Backup plan</h3><p>If the AI request fails, the app still makes a low-cost plan and says so.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Admin tools</h3><p>Fills in food details for the admin to review, and writes a weekly price summary.</p></li>
       </ul>
     </section>
     <section class="border-t border-line px-6 py-12">
-      <h2 class="mb-4 font-display text-5xl font-black">How it helps users</h2>
+      <h2 class="mb-4 font-display text-5xl font-black">Built with</h2>
       <ul class="grid gap-4 md:grid-cols-3">
-        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Plan within a budget</h3><p>See the cost of a plan and how much it goes over your budget.</p></li>
-        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Shop with a list</h3><p>The plan comes with a shopping list and nutrition summary.</p></li>
-        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Share local prices</h3><p>Approved reports update the prices everyone sees per market.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Frontend</h3><p>HTML, Tailwind CSS and JavaScript.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Backend</h3><p>Node.js, Express and MongoDB.</p></li>
+        <li class="rounded-lg border border-line bg-surface p-6"><h3 class="mb-2 text-xl font-bold text-flare">Services</h3><p>Firebase Authentication and Firebase AI Logic.</p></li>
       </ul>
     </section>
     <section class="border-t border-line px-6 py-12">
       <h2 class="mb-4 font-display text-5xl font-black">The problem it solves</h2>
-      <p class="max-w-prose text-lg">Planning healthy meals on a tight budget takes time, food prices differ between markets, and allergies narrow the choices. Cucina Povera brings planning, costs, allergies and market prices into one app.</p>
-    </section>
-    <section class="border-t border-line px-6 py-12">
-      <h2 class="mb-4 font-display text-5xl font-black">Built with</h2>
-      <p class="max-w-prose text-lg">HTML, Tailwind CSS, JavaScript, Node.js, Express, MongoDB, Firebase Authentication and Gemini through Firebase AI Logic.</p>
+      <p class="max-w-prose text-lg">Planning meals on a tight budget is hard when you have to guess the cost and also watch for allergies. Cucina Povera plans meals around the money you have and shows what you get for it.</p>
     </section>
   </main>
 
-  <footer class="border-t border-line px-6 py-8 text-center text-sm text-ash">© <span id="year">2026</span> Vince Leo G. Bandong</footer>
+  <a id="top" class="invisible fixed bottom-4 right-4 z-20 grid size-12 place-items-center rounded-full bg-blood hover:bg-paper hover:text-blood" href="#main" aria-label="Back to top"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+
+  <footer class="border-t border-line px-6 pt-8 pb-20 text-center text-sm text-ash">© <span id="year">2026</span> Vince Leo G. Bandong</footer>
 </body>
 </html>

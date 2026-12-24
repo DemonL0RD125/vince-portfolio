@@ -15,9 +15,9 @@
   <header class="fixed inset-x-0 top-0 z-20 border-b border-line bg-ink">
     <nav class="w-full flex h-16  items-center justify-between px-6" aria-label="Main">
       <a class="flex min-h-11 items-center gap-3 font-bold" href="index.html#home"><img src="./public/vince.webp" alt="" class="size-10 rounded-full bg-blood object-cover object-top">Vince Bandong</a>
-      <button id="toggle" class="min-h-11 rounded-lg border border-blood px-4 md:hidden" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <button id="toggle" class="grid size-11 place-items-center rounded-lg border border-blood md:hidden" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
       <ul id="menu" class="absolute inset-x-0 top-16 hidden flex-col border-b border-line bg-ink px-6 py-2 md:static md:flex md:flex-row md:gap-8 md:border-0 md:p-0">
-        <li><a class="flex min-h-12 items-center border-b-2 border-transparent hover:text-flare aria-[current]:border-flare aria-[current]:text-flare" href="index.html#about">About</a></li>
+        <li><a class="flex min-h-12 items-center border-b-2 border-transparent hover:text-flare aria-[current]:border-flare aria-[current]:text-flare" href="index.html#about">About Me</a></li>
         <li><a class="flex min-h-12 items-center border-b-2 border-transparent hover:text-flare aria-[current]:border-flare aria-[current]:text-flare" href="index.html#projects" aria-current="page">Projects</a></li>
         <li><a class="flex min-h-12 items-center border-b-2 border-transparent hover:text-flare aria-[current]:border-flare aria-[current]:text-flare" href="index.html#contact">Contact</a></li>
       </ul>
@@ -31,6 +31,7 @@
         <a class="inline-flex min-h-11 items-center text-flare hover:underline" href="index.html#projects">← Back to projects</a>
         <h1 class="font-display text-7xl font-black">Casa Mía</h1>
         <p class="mt-4 text-xl lg:text-2xl">A boarding house management system that keeps rooms, rent, utility bills, repair requests and gate logs in one place for owners and tenants, with AI help on both sides.</p>
+        <a class="mt-4 inline-flex min-h-11 items-center rounded-lg bg-blood px-6 font-bold" href="https://demonl0rd125.github.io/boarding-house-management/index.html" target="_blank" rel="noopener">Open live demo</a>
       </div>
     </section>
     <section class="border-t border-line px-6 py-12">
@@ -110,6 +111,8 @@
     </section>
   </main>
 
-  <footer class="border-t border-line px-6 py-8 text-center text-sm text-ash">© <span id="year">2026</span> Vince Leo G. Bandong</footer>
+  <a id="top" class="invisible fixed bottom-4 right-4 z-20 grid size-12 place-items-center rounded-full bg-blood hover:bg-paper hover:text-blood" href="#main" aria-label="Back to top"><svg class="size-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></a>
+
+  <footer class="border-t border-line px-6 pt-8 pb-20 text-center text-sm text-ash">© <span id="year">2026</span> Vince Leo G. Bandong</footer>
 </body>
 </html>

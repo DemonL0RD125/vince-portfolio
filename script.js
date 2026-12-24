@@ -8,7 +8,6 @@ function setMenu(open) {
   menu.classList.toggle('hidden', !open);
   menu.classList.toggle('flex', open);
   toggle.setAttribute('aria-expanded', open);
-  toggle.textContent = open ? 'Close' : 'Menu';
 }
 toggle.addEventListener('click', () => setMenu(menu.classList.contains('hidden')));
 document.querySelector('header').addEventListener('click', (e) => e.target.closest('a') && setMenu(false));
@@ -34,3 +33,9 @@ function highlight() {
 }
 addEventListener('scroll', highlight, { passive: true });
 highlight();
+const topButton = document.querySelector('#top');
+if (topButton) {
+  const showTop = () => topButton.classList.toggle('invisible', scrollY < 300);
+  addEventListener('scroll', showTop, { passive: true });
+  showTop();
+}
