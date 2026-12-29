@@ -780,6 +780,9 @@
       font-size: var(--text-xl);
       line-height: var(--tw-leading, var(--text-xl--line-height));
     }
+    .lg\:text-\[7\.5vw\] {
+      font-size: 7.5vw;
+    }
     .lg\:text-\[clamp\(6rem\,11vw\,14rem\)\] {
       font-size: clamp(6rem, 11vw, 14rem);
     }
@@ -804,11 +807,19 @@ html {
   }
 }
 #home {
-  background: linear-gradient(90deg, rgb(10 10 10 / 0.7), rgb(10 10 10 / 0.35) 45%, rgb(10 10 10 / 0.1)), url("public/desk.png") center 75% / cover no-repeat;
+  background: linear-gradient(90deg, rgb(10 10 10 / 0.5), rgb(10 10 10 / 0.2) 32%, rgb(10 10 10 / 0) 45%), url("public/desk.png") center 80% / cover no-repeat;
 }
 @media (width < 64rem) {
   #home {
-    background: linear-gradient(rgb(10 10 10 / 0.45), rgb(10 10 10 / 0.85) 55%), url("public/desk.png") 56% top / cover no-repeat;
+    background: linear-gradient(rgb(10 10 10 / 0.3), rgb(10 10 10 / 0.8) 60%), url("public/desk.png") 49% top / cover no-repeat;
+  }
+}
+#home a:not(.bg-blood, :hover) {
+  background-color: rgb(10 10 10 / 0.92);
+}
+@media (64rem <= width < 80rem) {
+  #home {
+    background: linear-gradient(90deg, rgb(10 10 10 / 0.85), rgb(10 10 10 / 0.75) 40%, rgb(10 10 10 / 0) 55%), url("public/desk.png") left 80% / cover no-repeat;
   }
 }
 @property --tw-scroll-snap-strictness {
