@@ -803,6 +803,14 @@ html {
     scroll-behavior: auto;
   }
 }
+#home {
+  background: linear-gradient(90deg, rgb(10 10 10 / 0.7), rgb(10 10 10 / 0.35) 45%, rgb(10 10 10 / 0.1)), url("public/desk.png") center 75% / cover no-repeat;
+}
+@media (width < 64rem) {
+  #home {
+    background: linear-gradient(rgb(10 10 10 / 0.45), rgb(10 10 10 / 0.85) 55%), url("public/desk.png") 56% top / cover no-repeat;
+  }
+}
 @property --tw-scroll-snap-strictness {
   syntax: "*";
   inherits: false;
