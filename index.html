@@ -28,10 +28,13 @@
     <section id="home" class="grid w-full items-end gap-8 px-6 pt-24 lg:min-h-svh lg:grid-cols-[1.2fr_1fr]">
       <div class="text-center lg:self-center lg:pb-16 lg:text-left">
         <h1 class="text-balance font-display text-[clamp(3rem,11vw,7rem)] font-black leading-none lg:text-[clamp(6rem,11vw,14rem)]">Vince Leo G. Bandong</h1>
-        <p class="mt-6 text-xl text-ash lg:text-3xl">Transforming Ideas into Reality.</p>
+        <p class="mt-6 font-mono text-base text-flare lg:text-xl"><span class="text-ash" aria-hidden="true">vince@portfolio:~$ </span>Web and App Developer<span class="motion-safe:animate-pulse" aria-hidden="true">_</span></p>
+        <p class="mt-3 text-xl text-ash lg:text-3xl">Transforming Ideas into Reality.</p>
+        <p class="mt-3 font-mono text-sm text-ash lg:text-base">HTML · CSS · JavaScript · Python · Kotlin · PHP</p>
         <div class="mt-8 flex flex-wrap justify-center gap-3 pb-8 lg:justify-start lg:pb-0">
           <a class="inline-block rounded-lg border border-blood px-8 py-3 font-bold transition-colors motion-reduce:transition-none hover:bg-paper hover:text-blood bg-blood" href="#projects">View projects</a>
           <a class="inline-block rounded-lg border border-blood px-8 py-3 font-bold transition-colors motion-reduce:transition-none hover:bg-paper hover:text-blood" href="#contact">Contacts</a>
+          <a class="inline-block rounded-lg border border-blood px-8 py-3 font-bold transition-colors motion-reduce:transition-none hover:bg-paper hover:text-blood" href="https://github.com/DemonL0RD125" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
       <div class="relative order-first mx-auto w-full max-w-xs self-end lg:order-none lg:max-w-[min(100%,80svh)] lg:mr-0">
@@ -60,25 +63,49 @@
     <section id="projects" class="w-full px-6 py-16">
       <h2 class="mb-4 font-display text-4xl font-black">Projects</h2>
       <ul class="mt-6 flex snap-x snap-mandatory gap-4 overflow-x-auto pb-4 sm:grid sm:grid-cols-2 sm:gap-6 sm:overflow-visible sm:pb-0 lg:grid-cols-4">
-        <li class="w-4/5 shrink-0 snap-start sm:w-auto">
-          <a class="group block rounded-lg border border-line bg-surface p-4 transition-colors motion-reduce:transition-none hover:border-flare" href="casamia.html">
+        <li class="flex w-4/5 shrink-0 snap-start flex-col rounded-lg border border-line bg-surface p-4 sm:w-auto">
+          <a class="group block" href="casamia.html">
             <img src="./public/casamia.jpg" alt="" width="640" height="640" class="h-auto w-full rounded-lg">
-            <h3 class="mt-4 text-center font-display text-4xl font-extrabold group-hover:text-flare">Casa Mía</h3>
+            <h3 class="mt-4 font-display text-4xl font-extrabold group-hover:text-flare">Casa Mía</h3>
           </a>
+          <p class="mt-2 text-ash">A boarding house management system for rooms, bills, repairs and gate logs.</p>
+          <ul class="mt-4 mb-4 flex flex-wrap gap-2" aria-label="Technologies used"><li class="rounded-lg border border-blood px-3 py-1 text-sm">HTML</li><li class="rounded-lg border border-blood px-3 py-1 text-sm">CSS</li><li class="rounded-lg border border-blood px-3 py-1 text-sm">JavaScript</li><li class="rounded-lg border border-blood px-3 py-1 text-sm">Firebase</li><li class="rounded-lg border border-blood px-3 py-1 text-sm">Gemini</li></ul>
+          <div class="mt-auto flex flex-wrap gap-3">
+            <a class="inline-flex min-h-11 items-center rounded-lg bg-blood px-5 font-bold hover:bg-paper hover:text-blood" href="https://demonl0rd125.github.io/boarding-house-management/index.html" target="_blank" rel="noopener" aria-label="Casa Mía live demo">Live demo</a>
+            <a class="inline-flex min-h-11 items-center rounded-lg border border-blood px-5 font-bold hover:border-flare" href="casamia.html" aria-label="Casa Mía details">Details</a>
+          </div>
         </li>
-        <li class="w-4/5 shrink-0 snap-start sm:w-auto">
-          <a class="group block rounded-lg border border-line bg-surface p-4 transition-colors motion-reduce:transition-none hover:border-flare" href="cucina-povera.html">
+        <li class="flex w-4/5 shrink-0 snap-start flex-col rounded-lg border border-line bg-surface p-4 sm:w-auto">
+          <a class="group block" href="cucina-povera.html">
             <img src="./public/cucina.jpg" alt="" width="640" height="640" class="h-auto w-full rounded-lg">
-            <h3 class="mt-4 text-center font-display text-4xl font-extrabold group-hover:text-flare">Cucina Povera</h3>
+            <h3 class="mt-4 font-display text-4xl font-extrabold group-hover:text-flare">Cucina Povera</h3>
           </a>
+          <p class="mt-2 text-ash">A budget meal planner that turns your money and allergies into meals.</p>
+          <ul class="mt-4 mb-4 flex flex-wrap gap-2" aria-label="Technologies used"><li class="rounded-lg border border-blood px-3 py-1 text-sm">Tailwind CSS</li><li class="rounded-lg border border-blood px-3 py-1 text-sm">JavaScript</li><li class="rounded-lg border border-blood px-3 py-1 text-sm">Node.js</li><li class="rounded-lg border border-blood px-3 py-1 text-sm">Express</li><li class="rounded-lg border border-blood px-3 py-1 text-sm">MongoDB</li><li class="rounded-lg border border-blood px-3 py-1 text-sm">Firebase</li></ul>
+          <div class="mt-auto flex flex-wrap gap-3">
+            <a class="inline-flex min-h-11 items-center rounded-lg bg-blood px-5 font-bold hover:bg-paper hover:text-blood" href="https://demonl0rd125.github.io/cucina-povera/index.html" target="_blank" rel="noopener" aria-label="Cucina Povera live demo">Live demo</a>
+            <a class="inline-flex min-h-11 items-center rounded-lg border border-blood px-5 font-bold hover:border-flare" href="cucina-povera.html" aria-label="Cucina Povera details">Details</a>
+          </div>
         </li>
       </ul>
+    </section>
+
+    <section id="github" class="w-full border-t border-line px-6 py-16">
+      <h2 class="mb-4 font-display text-4xl font-black">GitHub Activity</h2>
+      <dl id="stats" class="mb-6 flex flex-wrap gap-4" hidden>
+        <div class="rounded-lg border border-line bg-surface px-6 py-4"><dt class="text-ash">Public repositories</dt><dd id="repos" class="font-display text-4xl font-black text-flare"></dd></div>
+        <div class="rounded-lg border border-line bg-surface px-6 py-4"><dt class="text-ash">Followers</dt><dd id="followers" class="font-display text-4xl font-black text-flare"></dd></div>
+      </dl>
+      <div id="heatmap" class="mb-6 overflow-x-auto rounded-lg bg-paper p-4" tabindex="0" aria-label="Contribution chart, scroll sideways">
+        <img src="https://ghchart.rshah.org/c1121f/DemonL0RD125" alt="Chart of DemonL0RD125 GitHub contributions over the past year" width="663" height="104" loading="lazy" class="w-full min-w-[40rem]">
+      </div>
+      <a class="inline-flex min-h-11 items-center text-flare hover:underline" href="https://github.com/DemonL0RD125" target="_blank" rel="noopener">See my GitHub profile →</a>
     </section>
 
     <section id="contact" class="border-t border-line">
       <div class="w-full px-6 py-16">
         <h2 class="mb-4 font-display text-4xl font-black">Contact</h2>
-        <ul class="grid gap-4 md:grid-cols-3">
+        <ul class="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           <li class="flex items-center gap-4 rounded-lg border border-line bg-surface p-6">
             <svg class="size-10 text-flare" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>
             <p class="flex-1 text-xl"><span class="sr-only">Facebook: </span>Vince Leo G. Bandong</p>
@@ -89,7 +116,13 @@
           </li>
           <li class="flex items-center gap-4 rounded-lg border border-line bg-surface p-6">
             <svg class="size-10 text-flare" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg>
-            <p class="flex-1 text-xl"><span class="sr-only">Phone: </span>09064218619</p>
+            <p class="flex-1 text-xl"><span class="sr-only">Phone: </span>(+63) 9064218619</p>
+          </li>
+          <li>
+            <a class="flex h-full items-center gap-4 rounded-lg border border-line bg-surface p-6 hover:border-flare" href="https://github.com/DemonL0RD125" target="_blank" rel="noopener">
+              <svg class="size-10 text-flare" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+              <p class="flex-1 text-xl"><span class="sr-only">GitHub: </span>DemonL0RD125</p>
+            </a>
           </li>
         </ul>
       </div>

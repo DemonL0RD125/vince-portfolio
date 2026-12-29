@@ -39,3 +39,18 @@ if (topButton) {
   addEventListener('scroll', showTop, { passive: true });
   showTop();
 }
+
+const chart = document.querySelector('#heatmap img');
+if (chart) {
+  const hideChart = () => (chart.parentElement.hidden = true);
+  chart.addEventListener('error', hideChart);
+  if (chart.complete && !chart.naturalWidth) hideChart();
+  fetch('https://api.github.com/users/DemonL0RD125')
+    .then((response) => (response.ok ? response.json() : Promise.reject()))
+    .then((user) => {
+      document.querySelector('#repos').textContent = user.public_repos;
+      document.querySelector('#followers').textContent = user.followers;
+      document.querySelector('#stats').hidden = false;
+    })
+    .catch(() => {});
+}
